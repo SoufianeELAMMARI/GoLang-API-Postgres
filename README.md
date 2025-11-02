@@ -10,9 +10,9 @@ go mod download
 2. Start PostgreSQL:
 ```bash
 docker run -d -p 5432:5432 \
-  -e POSTGRES_USER=user \
-  -e POSTGRES_PASSWORD=pass \
-  -e POSTGRES_DB=taskdb \
+  -e POSTGRES_USER=postgres \
+  -e POSTGRES_PASSWORD=admin \
+  -e POSTGRES_DB=postgres \
   postgres:15-alpine
 ```
 
